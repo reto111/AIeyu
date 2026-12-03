@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "patch_id": "exam_transcription_20261127",
+  "items": [
+    {
+      "key": [
+        "TEM4_RU",
+        2017,
+        "25"
+      ],
+      "field": "stem",
+      "old_hash": "2d8d09434d31eef2818731924904af431705886f956093904f27ba8dc894ebf3",
+      "old": "ОКОЛО Красной площади я долго искал место, _____ можно было бы перейти на другую сторону улицы.",
+      "new": "Около Красной площади я долго искал место, _____ можно было бы перейти на другую сторону улицы.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem4/tem4_russian_2017_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "原图句首只首字母大写，恢复原印大小写，不改选项或参考"
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2018,
+        "44"
+      ],
+      "field": "correct_answer",
+      "old_hash": "8f097023401b3d58704c1f3abea8ec2eba57c387f09d10125cd66076afd13b1e",
+      "old": "D",
+      "new": "B",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "automatic_pdf_text_table_not_visual",
+            "answer": "B",
+            "evidence": [
+              {
+                "answer": "B",
+                "file": "data/raw_pdfs/tem4/tem4_russian_2018_answers.pdf",
+                "pdf_page": 2
+              }
+            ]
+          },
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "B",
+            "evidence": {
+              "key": "TEM4_RU:2018:44",
+              "question_source": "data/raw_pdfs/tem4/tem4_russian_2018_questions.pdf",
+              "question_pdf_page": 6,
+              "question_image": "flag_TEM4_RU_2018_44_p6.png",
+              "answer_source": "data/raw_pdfs/tem4/tem4_russian_2018_answers.pdf",
+              "answer_pdf_page": 2,
+              "answer_image": "TEM4_RU_2018_answer_p2.png",
+              "database_answer": "D",
+              "source_answer": "B",
+              "reviewer": "本会话助手原图核对",
+              "independent_expert": false,
+              "original_database_changed": false,
+              "decision": "research_reference_corrected_from_source",
+              "reason": "原题四选项核图与答案表同题核图，按资料答案页建立研究更正；旧批准日志多为模型规则审核，不代替本次据源记录"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2018,
+        "45"
+      ],
+      "field": "correct_answer",
+      "old_hash": "955cca1ceba45052d85984d3a2565f4ce25b7488602c60a165598bf80b26e472",
+      "old": "B",
+      "new": "D",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "automatic_pdf_text_table_not_visual",
+            "answer": "D",
+            "evidence": [
+              {
+                "answer": "D",
+                "file": "data/raw_pdfs/tem4/tem4_russian_2018_answers.pdf",
+                "pdf_page": 2
+              }
+            ]
+          },
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "D",
+            "evidence": {
+              "key": "TEM4_RU:2018:45",
+              "question_source": "data/raw_pdfs/tem4/tem4_russian_2018_questions.pdf",
+              "question_pdf_page": 6,
+              "question_image": "flag_TEM4_RU_2018_44_p6.png",
+              "answer_source": "data/raw_pdfs/tem4/tem4_russian_2018_answers.pdf",
+              "answer_pdf_page": 2,
+              "answer_image": "TEM4_RU_2018_answer_p2.png",
+              "database_answer": "B",
+              "source_answer": "D",
+              "reviewer": "本会话助手原图核对",
+              "independent_expert": false,
+              "original_database_changed": false,
+              "decision": "research_reference_corrected_from_source",
+              "reason": "原题四选项核图与答案表同题核图，按资料答案页建立研究更正；旧批准日志多为模型规则审核，不代替本次据源记录"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2018,
+        "49"
+      ],
+      "field": "correct_answer",
+      "old_hash": "955cca1ceba45052d85984d3a2565f4ce25b7488602c60a165598bf80b26e472",
+      "old": "B",
+      "new": "C",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "automatic_pdf_text_table_not_visual",
+            "answer": "C",
+            "evidence": [
+              {
+                "answer": "C",
+                "file": "data/raw_pdfs/tem4/tem4_russian_2018_answers.pdf",
+                "pdf_page": 2
+              }
+            ]
+          },
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "C",
+            "evidence": {
+              "key": "TEM4_RU:2018:49",
+              "question_source": "data/raw_pdfs/tem4/tem4_russian_2018_questions.pdf",
+              "question_pdf_page": 6,
+              "question_image": "flag_TEM4_RU_2018_44_p6.png",
+              "answer_source": "data/raw_pdfs/tem4/tem4_russian_2018_answers.pdf",
+              "answer_pdf_page": 2,
+              "answer_image": "TEM4_RU_2018_answer_p2.png",
+              "database_answer": "B",
+              "source_answer": "C",
+              "reviewer": "本会话助手原图核对",
+              "independent_expert": false,
+              "original_database_changed": false,
+              "decision": "research_reference_corrected_from_source",
+              "reason": "原题四选项核图与答案表同题核图，按资料答案页建立研究更正；旧批准日志多为模型规则审核，不代替本次据源记录"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2019,
+        "40"
+      ],
+      "field": "stem",
+      "old_hash": "c65f086197b459d1a550c681faedace7f621a7e2fa08463a558d02c5285dd8df",
+      "old": "Однажды, ... сборник стихов",
+      "new": "Однажды, ... сборник стихов С. Есенина, я сам попробовал сочинять стихи.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem4/tem4_russian_2019_full.pdf",
+        "pages": [
+          3
+        ],
+        "reason": "姓名首字母С.及后续题干误混为选项C；原题干由本页文字恢复"
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2019,
+        "40"
+      ],
+      "field": "option:C",
+      "old_hash": "6bd1426846f7cb9203f46571580de7a516a79e47ed0fd71a36774e36f71c9aa6",
+      "old": "Есенина, я сам попробовал сочинять стихи.",
+      "new": "прочитав",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem4/tem4_russian_2019_full.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "实际选项C在下一页页首，恢复原印选项，不改给定参考"
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2019,
+        "50"
+      ],
+      "field": "option:A",
+      "old_hash": "cbbaa5a604eb6b901e7d82f97aad6ce02f01d35484175449518da21f5781a6fd",
+      "old": "умение умения",
+      "new": "умение",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem4/tem4_russian_2019_full.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "第二栏B的умения误串入A；原页A仅умение"
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2024,
+        "16"
+      ],
+      "field": "stem",
+      "old_hash": "7a511830ed51ff3504882d64e3549e0f57adc3f9e9822f312a7390431a44d7dc",
+      "old": "Нет счастья _____, чем чувствовать, что люди любят тебя и радуются твоему присутствию.",
+      "new": "Нет _____ счастья, чем чувствовать, что люди любят тебя и радуются твоему присутствию.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem4/tem4_russian_2024_full.pdf",
+        "pages": [
+          2
+        ],
+        "reason": "原页空格在счастья之前；恢复空格位置，不以语法猜补。"
+      }
+    },
+    {
+      "key": [
+        "TEM4_RU",
+        2024,
+        "63"
+      ],
+      "field": "stem",
+      "old_hash": "534bf1b7985926a7244825bcb68fea184da0a407d94d7d1f577950b3727e33fe",
+      "old": "Важно, чтобы было хорошо и радостно всем, а _____ тебе.",
+      "new": "Важно, чтобы было хорошо и радостно всем, а не тебе _____.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem4/tem4_russian_2024_full.pdf",
+        "pages": [
+          7
+        ],
+        "reason": "原页保留а не тебе，空格位于тебе之后；补回漏转的не并恢复空格位置。"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2017,
+        "20"
+      ],
+      "field": "stem",
+      "old_hash": "926357636c72bf230d05e1883b1f55b2b236a5d423f2dae06b6b80c718e6ef30",
+      "old": "Никакая иная сила не делает человека великим и мудрым, ____ делает сила коллективного труда.",
+      "new": "Никакая иная сила не делает человека великим и мудрым, ____ это делает сила коллективного труда.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2017_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "原题PDF4明确含это，数据库漏字"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2017,
+        "20"
+      ],
+      "field": "correct_answer",
+      "old_hash": "8f097023401b3d58704c1f3abea8ec2eba57c387f09d10125cd66076afd13b1e",
+      "old": "D",
+      "new": "B",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "automatic_ocr_not_visual",
+            "answer": "B",
+            "evidence": [
+              {
+                "answer": "B",
+                "ocr_file": "tem8_russian_2017_answers_p5.txt",
+                "source": "separate_answer_pdf",
+                "visual_certification": false
+              }
+            ]
+          },
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "B",
+            "evidence": {
+              "answer_source": "data/raw_pdfs/tem8_russian_2017_answers.pdf",
+              "answer_pdf_page": 5,
+              "image": "tem8_russian_2017_answers_p5.png",
+              "image_sha256": "47e760bfa2ee6b75d1154d6c2299d29f48ad129923264c9c715c3d271489a4bd"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2017,
+        "32"
+      ],
+      "field": "option:D",
+      "old_hash": "fd9611a311d1dc2ddf96c26aa6e5d8922069700a9de77ab237d7586e3e650222",
+      "old": "отрывали р",
+      "new": "отрывали",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2017_questions.pdf",
+        "pages": [
+          5
+        ],
+        "reason": "原页D只有отрывали，无尾部孤立р"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "16"
+      ],
+      "field": "stem",
+      "old_hash": "6cd5db37da024dad82dff9e701bfe0e92d91a0485079dc5c9acd71604ffbc022",
+      "old": "Наташа ни за что это ____, она на это просто не способна.",
+      "new": "Наташа ни за что этого не ____, она на это просто не способна.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2018_questions.pdf",
+        "pages": [
+          3
+        ],
+        "reason": "原页明确этого не；恢复漏转字母го及否定词не。"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "23"
+      ],
+      "field": "correct_answer",
+      "old_hash": "c2e8c0cc2e73b9bd1ba9ef1979e73169b471e25b0e9909efe98fde462c0bf55f",
+      "old": "C",
+      "new": "B",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "automatic_ocr_not_visual",
+            "answer": "B",
+            "evidence": [
+              {
+                "answer": "B",
+                "ocr_file": "tem8_russian_2018_answers_p7.txt",
+                "source": "separate_answer_pdf",
+                "visual_certification": false
+              }
+            ]
+          },
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "B",
+            "evidence": {
+              "image": "tem8_russian_2018_answers_p7.png",
+              "image_sha256": "1b8d60f3c986a1a06f541c3c9c71a0258aebfea6fbafd4fd1571cb38591321fc",
+              "answer_pdf_page": 7
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "25"
+      ],
+      "field": "stem",
+      "old_hash": "85c757e3120a899a2de99d59146c2b481bfb203a40ead2427dcba22474a04ae2",
+      "old": "Петров не хотел ехать с охотниками в тайгу и было ____ отказываться, но те не отступали.",
+      "new": "Петров не хотел ехать с охотниками в тайгу и _____ было отказываться, но те не отступали.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2018_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "原空位在было前，恢复начал было结构对应的题面顺序。",
+        "rechecked_page": "2026-11-27, blank before было"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "26"
+      ],
+      "field": "stem",
+      "old_hash": "f1a468405dee953a11b8a7bec81affbef82c670f806ec7b74b1cd598406bfa81",
+      "old": "В жизни должно быть много всяких дел, и увлечению мало места ____.",
+      "new": "В жизни должно быть много всяких дел и увлечений, чтобы телевидению ____ мало места.",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2018_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "按原页恢复完整题干及空格位置，保留дел и увлечений和чтобы телевидению结构"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "26"
+      ],
+      "field": "option:B",
+      "old_hash": "0c868bf77193abf68b933eb97a94b1021cd9316828649017a0e56afb2c5aebb1",
+      "old": "отводилось",
+      "new": "отдавалось",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2018_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "放大原页B明确отдавалось，不是отводилось"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "28"
+      ],
+      "field": "correct_answer",
+      "old_hash": "798640599597df7a8daa32b1132f07850a68b5e71bd295650399a38074f52804",
+      "old": "A",
+      "new": "C",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "automatic_ocr_not_visual",
+            "answer": "C",
+            "evidence": [
+              {
+                "answer": "C",
+                "ocr_file": "tem8_russian_2018_answers_p8.txt",
+                "source": "separate_answer_pdf",
+                "visual_certification": false
+              }
+            ]
+          },
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "C",
+            "evidence": {
+              "image": "tem8_russian_2018_answers_p8.png",
+              "image_sha256": "7a18f527ddf26ea76628ffba074b06de727031896a5ac2b17683bdfb4c466da4",
+              "answer_pdf_page": 8
+            }
+          }
+        ]
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "28"
+      ],
+      "field": "option:A",
+      "old_hash": "f18664ede560c6f75eeca8be2aaf33898d56f632056fd06373a81f1750fd0461",
+      "old": "с капризамий",
+      "new": "с капризами",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2018_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "原题PDF4选项A末尾无多余й；仅研究层据原印恢复"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2018,
+        "29"
+      ],
+      "field": "option:C",
+      "old_hash": "67b928ba29c193372e7315d8c7fe9fa8d0b5448b35c0d9add2c00f833844af5f",
+      "old": "исполнена ,",
+      "new": "исполнена",
+      "source": {
+        "kind": "question_page_transcription",
+        "pdf": "data/raw_pdfs/tem8_russian_2018_questions.pdf",
+        "pages": [
+          4
+        ],
+        "reason": "原页词后无该逗号，删除转录残留；不改变所给参考"
+      }
+    },
+    {
+      "key": [
+        "TEM8_RU",
+        2024,
+        "16"
+      ],
+      "field": "correct_answer",
+      "old_hash": "798640599597df7a8daa32b1132f07850a68b5e71bd295650399a38074f52804",
+      "old": "A",
+      "new": "C",
+      "source": {
+        "kind": "provided_answer_transcription",
+        "evidence": [
+          {
+            "method": "assistant_visual_answer_field",
+            "answer": "C",
+            "evidence": {
+              "key": "TEM8_RU:2024:16",
+              "source_answer": "C",
+              "source_file": "data/raw_pdfs/tem8_russian_2024_full.pdf",
+              "answer_pdf_page": 23,
+              "image": "ocr/tem8_russian_2024_full_p23.png",
+              "image_sha256": "855644d8358f39946b1139478c33d92307724a34c0bd50472aba61b45809f8af",
+              "assistant_visually_checked": true,
+              "independent_expert_verified": false,
+              "original_database_answer": "A",
+              "matches_original": false,
+              "context_note": null
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

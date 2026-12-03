@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="/student-refinement.css" />
   </head>
   <body>
+    <a class="skip-link" href="#pageContent">跳到学习内容</a>
     <main class="shell">
       <div class="account-menu">
         <button id="openProductFeedbackBtn" class="feedback-entry" type="button" aria-haspopup="dialog">提建议</button>
@@ -37,10 +38,10 @@
         </div>
 
         <nav class="mainnav" aria-label="主要页面">
-          <button type="button" class="navbtn active" data-view="study" aria-label="学习"><span>学习</span><small lang="ru" aria-hidden="true">Учёба</small></button>
-          <button type="button" class="navbtn" data-view="practice" aria-label="练习"><span>练习</span><small lang="ru" aria-hidden="true">Практика</small></button>
-          <button type="button" class="navbtn" data-view="words" aria-label="单词"><span>单词</span><small lang="ru" aria-hidden="true">Слова</small></button>
-          <button type="button" class="navbtn" data-view="wrongbook" aria-label="错题本"><span>错题本</span><small lang="ru" aria-hidden="true">Ошибки</small></button>
+          <button type="button" class="navbtn active" data-view="study" aria-label="学习"><span>学习</span></button>
+          <button type="button" class="navbtn" data-view="practice" aria-label="练习"><span>练习</span></button>
+          <button type="button" class="navbtn" data-view="words" aria-label="单词"><span>单词</span></button>
+          <button type="button" class="navbtn" data-view="wrongbook" aria-label="错题本"><span>错题本</span></button>
         </nav>
 
         <section class="panel stats">
@@ -49,7 +50,7 @@
         </section>
       </aside>
 
-      <section class="pagearea">
+      <section class="pagearea" id="pageContent" tabindex="-1">
         <section id="studyPage" class="page active">
           <section class="workspace page-workspace study-workspace">
             <header class="topbar study-header">
@@ -129,7 +130,7 @@
             </div>
           </section>
           <div class="practice-layout">
-            <aside class="practice-tools">
+            <aside class="practice-tools" id="practiceTools">
               <section class="panel">
                 <h2>入门诊断</h2>
                 <div class="diagnostic">
@@ -178,15 +179,22 @@
               </header>
 
               <section id="emptyState" class="empty">
-                <h2>选择题型和数量后开始练习</h2>
-                <p>题目来自已审核的历年真题，页面会保留年份来源。</p>
+                <span class="practice-kicker">练习 · 理解 · 巩固</span>
+                <h2>从一组题，找到今天的进步。</h2>
+                <p>选好题型和数量，开始你的练习。做完后查看批改结果，再逐题理解错因。</p>
+                <span class="meta">已审核真题 · 保留年份来源</span>
               </section>
 
+              <section id="practiceNavigator" class="practice-navigator hidden" aria-label="答题导航">
+                <div class="practice-nav-heading"><span>本组题目 <small>实心表示已作答</small></span><button id="practiceSettingsBtn" type="button" class="linkbtn" aria-expanded="false" aria-controls="practiceTools">展开练习设置</button></div>
+                <nav id="questionNav" class="question-nav" aria-label="跳转到题目"></nav>
+              </section>
               <form id="quizForm" class="quiz hidden">
                 <div id="questionList"></div>
                 <div class="submitbar">
                   <button type="submit" class="primary">提交批改</button>
-                  <span id="answerHint"></span>
+                  <button id="nextUnansweredBtn" type="button" class="secondary">下一道未答</button>
+                  <span id="answerHint" role="status" aria-live="polite"></span>
                 </div>
               </form>
             </section>

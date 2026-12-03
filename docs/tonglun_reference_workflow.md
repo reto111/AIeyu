@@ -1,22 +1,46 @@
 # 《新时代俄语通论》双册研究语料与RAG
 
 <!-- tonglun-current-start -->
-## 2026-10-27《新时代俄语通论》双册知识库（持续）
+## 2026-11-03《新时代俄语通论》双册知识库（持续）
 
-- 最新[89处候选与227快照](tonglun_reference_current89_20261027.md)、[论文方法及结果底稿](tonglun_reference_thesis_preparation_20261027_001.md)。801原页、730正文页/302单元；175 ready（上65/下110）、127隔离、139原待核保持；整体内容审核尚未完成。
-- [候选27日002](../data/processed/tonglun_reference/editorial_candidates/evidence_preview_20261027_002.json)：139补证、79提案/60待证、89处建议，72局部组件为重叠维度；应用0、独立复核0。“将来时时”及свету等混合case保留仍有效。新增бобр→河狸学名桥接、雪莲花→雪花莲双语预览旁证、энергией→энергии电子原作及专著证据；укроп仍因规范名/俗名关系待证，017年代仍待证。
-- [89处字符出处](../data/processed/tonglun_reference/editorial_candidates/editorial_coordinates_20261027_002/README.md)保持原87处ID、原范围、页绑定及责任：3括注、12转录、74未全面分类，不计为89处教材勘误。[数据卡27日002](../data/processed/tonglun_reference/research_exports/dataset_card_20261027_002/README.md)含302单元元数据，无隔离正文；其227未测是创建时状态，后续已测见论文底稿。
-- [当前139项统一评阅包002](../data/processed/tonglun_reference/research_reviews/issues139_current_20261027_002/README.md)：139case、127审计预览、278空槽，未盲化，独立评分0；原139待核原文及哈希保持。
-- [五单元规范化](tonglun_reference_normalized_five_units_20261026.md)5455码位/235记法/92教学组；047限纯文本，词内斜体、精确字形、调核与理论未认证。另两编校单元原3136码位/5页完整纯文本复读，227固定175＋47编校未批准＋5规范化未批准、61编辑、395096码位，不自动应用当前89建议。
-- [227研究快照](../data/processed/tonglun_reference/research_exports/editorial227_preview_20261027_001/README.md)保留旧225全部记录，默认175、编校开关222、规范化开关180、两项227。原139待核/127隔离不因研究快照纳入而解除。
-- [冻结227检索](../data/processed/tonglun_reference/rag/editorial227_evaluation_20261027_001.json)：原四组150/16/127及5开发题沿用225封存，只重算222/227；942名次记录中322新算/620沿用。220→222、225→227旧150名次逐条不变，新两开发题目标均第1；227旧150 top1/3/5为97/121/126。225时066从4跌出前5、069从1降2的退步仍保留。普通无关8/8空、重叠范围外3/8空，未纳入目标泄漏0；非独立正确率。
-- [225本地证据包](tonglun_reference_traceable225_local_20261027.md)仍用自身冻结数据，支持检索/重放/逐字引句页定位。225来源、57派生、413跨页及620旧命中表通过；无关主张配有效引句仍可通过，语义支持未解决。两版本各8次移目录隔离命令无网络/DB，Python审计钩子不是操作系统沙箱。
-- [需求规则第二版压力检验](tonglun_reference_requirement_challenges_20261027.md)：原40题已用于开发，另新20题仍漏6/误2；同一助手压力题，不推断总体准确率，不默认接学生流程。新增收费OCR/生成0，未读学生库、未改其他书库/PDF，未部署、提交、推送。
-- 语调342编辑上下文、603记号及540星号对，32曲线另计，不称自然例句或完整调核；附录32页895首轮记录、5待核及正式导入0保持。[书目原页与RIS/BibTeX](tonglun_reference_bibliographic_evidence_20261026.md)保留。
-- [最新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_102131.json)固定1530文件，[封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_029.json)；采样2026-10-27T02:21:30.426Z为5小时96.0%、周41.0%，不是财务余额。继续未决组件、整单元和独立专家/语义/生成评价。
-
-
-- 新外层已另实跑：[52级封存/1706唯一指纹](../data/processed/tonglun_reference/reviews/recursive_chain_verification_20261027_002.json)与[115份Markdown/2361本地链接](../data/processed/tonglun_reference/reviews/current_documents_links_with_origins_20261026_003.json)均通过；链接计数对应该次检查范围。本行是随后追加的验证入口，不改任何封存文件。
+- [当前研究入口012](tonglun_reference_research_entry_20261103_012.md)集中[使用指南](tonglun_reference_quickstart_20261102.md)、[讨论稿004](tonglun_reference_paper_discussion_draft_20261103_004.md)及11月3日专业词面/馆藏补证；既有29项数字/案例核对通过。302正文/默认175，原139待核、原库编辑0、独立专家/真实生成0保持。
+- [措辞修订004](tonglun_reference_paper_discussion_draft_20261103_004.md)明确上下文已构造但未发送，EG26不作隔离因果归因；实验正文数字不变、29项数字/案例核对通过。当前导师包003同步004，旧包002仍封存003；无新模型回答或独立语义审定。
+- [词干增音整节核图](tonglun_reference_stem_extension_visual_20261103.md)完整833码位对照PDF380—381中本节，六区段及原PDF放大图留存；可见“流动／лям-а”，仅确认印刷对应，不据常见词形猜改。完整斜体/界符/译义仍未认证，TL-V1-084保持，不算两整页或新增历史唯一页审定。
+- [导师包003](tonglun_reference_advisor_bundle_20261103_003.md)同步讨论稿004，6文件15402字节；20本地链接替为编号后反向还原全文一致，项目外解压/字节CRC/指纹与篡改拒绝通过。仅本地未发送，无正文原件或问答，不代替语义评阅。
+- [编码版本比较](tonglun_reference_unicode_versions_20261103.md)逐条比对302原录旧指纹并重放93旧提案：602749→602792的43码位完全解释，73单元变化非错误数；组合附标2462→2460来自整理说明−4、两补重音+2，非删两重音。未改原录或重做核图。
+- [三官方馆藏版本补查](tonglun_reference_naval_catalogue_versions_20261103.md)区分П-684实物1722／沿印1720、官阶表1767—1800／沿印1722及1778第五次印刷。目录已读但新原页0；新读本cache miss或空导航，不据此改军衔译名。
+- [плывун中文专业术语补证](tonglun_reference_plyvun_zh_terms_20261103.md)：GEO148实际读4选定页，教材380复看；quicksand—流砂与教育辞书流沙分记，非84页全读或唯一俄汉对应，TL-V1-084保持，原正文不改。
+- [军衔原件新路线](tonglun_reference_naval_primary_probe_20261103.md)：取得1720国家馆藏和官方文献目录，版本1720/1780/1997分开；三种本地传输均TLS/EOF失败，原条例正文阅读0、未关证书校验，不据目录解除TL-V1-018或选定唯一译名。
+- [实际使用指南](tonglun_reference_quickstart_20261102.md)及9次本地CLI示范通过：默认/显式规范化、统计需求不支持、附录候选门禁及原印拒绝。首001因Windows输出编码解码失败保留，002显式UTF-8通过；附录复用旧查询器，不新增正式导入或独立题。
+- [年代原始论文全文补读](tonglun_reference_chronology_article_20261102.md)：1956年Георгиев43–67共25页实际目视，23新范围/43及63两页复读；68仅边界，非167页全刊。第43页无显式页码按篇序推定另记。时长与史前时点不混，未建立教材直接引据/当前共识，TL-V1-017仍待核，无新正文修字。
+- [页级窗口候选](tonglun_reference_page_window_experiment_20261102.md)固定70旧开发题：前三单元排名不改，整节省略3→0、码位约少37.56%，默认短锚点18→16、编校34→26，10处丢失已局部阅读，非答案错误率。933页片段/93编辑、7+3检查及19文件ZIP项目外70重放/5CLI通过；不建议默认替换，旧生成输入不变。
+- [上下文与归因两篇补读](tonglun_reference_context_literature_20261102.md)取得ACL原件/BibTeX，实际读26选定文本页、6其中图表页；下载PDF共45页非全读。此前8项与本次2项共10选定来源，非系统综述、框架安装或论文复现，不把窗口裁片损失称为模型中间遗失。
+- [默认25短锚点核图](tonglun_reference_ready25_anchor_visual_20261102.md)完成25片段/24图；与编校45合为70锚点、两选择内70不同图，RG25/EG09/EG20跨页。不是70整节审定或新增历史70唯一页，程序原印认证仍拒绝。[论文补段002](tonglun_reference_paper_followup_20261102_002.md)已写好，作者选主分析并合并核对仍预算2–4小时。
+- [默认25题计分诊断](tonglun_reference_ready25_score_diagnosis_20261102.md)复现175/302两范围原/候选全部22上下文缺口观察；目标非空失焦与跨词界、分数竞争、前五不入前三分开。RG04名次2/4/3/5，RG21联合事后第6，旧null保留；不是新检索或独立修复验证。
+- [附录版次补查002](tonglun_reference_bibliography_probe_20261102_002.md)：2004目录索引168页与馆员参考书目索引169页、出版社2021后出170页分记；参考列表直开cache miss，没有取得2005完整卡/版权页，既有2005机构线索不能唯一决定替换，TLA-BIB-002保持。
+- [70题上下文分布](tonglun_reference_context_exposure70_20261102.md)：事后140记录，原123/候选126不同来源，67同列表/3变，3题整节省略但目标前三被丢0。175默认文字260817占43.27%、49编校136983、78规范化204992；文字量/单元/重复放置不混作自然频率或新问答指标。
+- [45锚点原页核对](tonglun_reference_gap45_anchor_visual_20261102.md)：按原顺序实际看45短片段对应47图（本次不同图，非新增历史唯一页），EG09/EG20跨页；所选文字均可对应，程序原印拒绝/整页整节未认证。旧报告与讨论稿保留核图前时点。
+- [评阅操作说明](tonglun_reference_fidelity_rating_operations_20261102.md)：9探针涉及8段1805码位复读，演示复合判断/条件继承和加强语气的证据边界；原30探针/20拟请求及42输入文件不改，不新增量化金标/空评分进度，真实回答与独立评分0。
+- [45题缺口计分诊断](tonglun_reference_editorial_gap45_score_diagnosis_20261102.md)复现原11/候选10实际上下文缺口，21观察非21不同题；EG22同分、EG35仅联系未达双字阈值。原前五与分数一致，事后全排名不改旧null，不称新独立实验/算法修复。
+- [附录年份新线索](tonglun_reference_bibliography_year_lead_20261102.md)：INION机构索引列2005二版，直接访问429；不同于取得版权页/完整权威卡，TLA-BIB-002不统一/不解除。最初错误作者检索明确排除，原139正文与附录分计。
+- [45编校单元补读](tonglun_reference_editorial_gap45_20261102.md)：完整研究快照125687码位，45题先冻结后360检索；含编校224/联合302前5原35/45、回退36/45，实际上下文34/45、35/45。175/253目标排除率为不适用；原150+82+25+45目标覆盖302不是独立题/全部命中。
+- [默认25缺口补读与开发检索](tonglun_reference_ready_gap25_20261102.md)：完整归档文本33651码位，25题/锚点先冻结再200检索；默认top5原20/25、回退21/25，联合302为19/25、20/25。旧150目标加25覆盖默认175，不是全部命中/正确率；RG16“单数词尾”误取“数词”失败保留。
+- [概述语境诊断](tonglun_reference_overview_context_20261102.md)3目标×3条件、72检索：含糊末级无命中，提供父级/全路径后top5均3/3，但top1父级2/3、全路径1/3；人工线索非泛化收益。RG11后核PDF20/21仅确认原印“语体形式”，无新正文编辑，不把25文本初读称25核图审定。
+- [关系表研究导出003](tonglun_reference_relational302_20261102.md)及[5文件ZIP](../data/processed/tonglun_reference/research_exports/portable_relational302_archive_20261102_001/tonglun_relational302_research.zip)逐条重放302正文、730页/933片段、487来源段、139问题/93编辑及3后续补证。175缺失独立审核字段保留NULL；13项目外CLI、backup API、一致性/外键/只读写拒绝、ZIP字节与CRC通过。仅新序列化，非新语料版本/原库迁移，001失败回滚保留，002中间版与003分存。
+- [材料与情境说明](tonglun_reference_data_statement_20261101.md)重核302/上145下157、602792码位、730正文页绑定、93旧编辑；教材教学例证不当自然话语频率，原录不认证原印，检索表示与术语字面匹配口径分开。
+- [问题复用台账004](tonglun_reference_question_reuse_registry_20261102_004.md)13组622成员/541不同字符串、77同文簇；窗口70全部复用原25/45，未增加独立样本。003原12组552/541范围保留，不把项目外重放再次登记为新题。
+- [8项方法文献](tonglun_reference_method_literature_20261101.md)核原发表元数据、摘要及选定方法段，保留原始BibTeX；非通读/系统综述/论文复现，不宣称首次区分证据支持与事实性，未安装评估框架或外调评判模型。
+- [48问题措辞实验](tonglun_reference_requirement_surface_20261101.md)为6主题×8变体；384检索中目标均入上下文，每入口/范围24/42不索取计数措辞被误拦。候选全走原非空词路线；事后384固定来源判断不变，非独立样本。
+- [禁止语候选001](tonglun_reference_negative_request_candidate_20261101.md)消除已见48题误拦，但20追加反例12→17符合声明意图，漏拦1→2新增A16；A18/A20仍失败，旧20压力判断不变。5单元检查通过，不据反例续补词、不推广默认。
+- [新规则离线ZIP](../data/processed/tonglun_reference/research_exports/portable_negative_scope_archive_20261102_001/tonglun_negative_request_scope_development.zip)18文件在项目外Python-I重放384检索、424问题—上下文原/候选判定，A16退化保留；5正反CLI/字节及CRC通过，网络/数据库/子进程/禁读尝试0，非OS隔离或语义评分。
+- [标题回退](tonglun_reference_title_bigram_experiment_20261101.md)旧开发命中有增益，[书外机制](tonglun_reference_fallback_failure_analysis_20261101.md)显示N01商标收费/N10作者概率同命中同分；另10书外空返回10→1，9新增非空中7未阻止。原四范围基线与默认入口保持，未生成答案。
+- [139问题专业导航002](tonglun_reference_professional_review_navigation_20261101_002.md)按127单元校验93旧编辑、218原页图及242文件引用；补词典裁图和组件入口，导航不算新评阅。[证据流程图](tonglun_reference_evidence_flow_20261101.md)区分页/单元/问题/执行次数。
+- [历史疑点补读](tonglun_reference_historical_source_readings_20261101.md)已取得1956完整原件但仅核作者页43/相关页63，教材137/146重核；早先获取失败留作历史。年代/军衔仍无唯一补丁；[因果位置补证](tonglun_reference_causal_conflict_20261101.md)也不解除原待核。
+- [787术语—正文关联](tonglun_reference_term_main_links_20261101.md)仍分术语首轮/提案与正文原录/快照；字面共现不是自然词频/翻译正确率，108书目不索引、附录未正式导入。原302基线及便携包在新入口可查。
+- [10题两臂生成材料](tonglun_reference_fidelity_pilot_materials_20261101.md)冻结20拟请求/30共享探针；真实调用/回答0，待此前提出的本次20次及选定教材片段外发授权，旧语法20次不外推。评分用[审计更正v2](tonglun_reference_fidelity_scoring_correction_20261101.md)，既有19项边界测试与120合成来源检查非模型准确率。
+- [讨论稿004](tonglun_reference_paper_discussion_draft_20261103_004.md)已整合本地负面窗口比较，29项数字与选定案例验证，非全文语义审定。按11月2日深夜重排：作者2–4小时，11月3日起每天2–4小时约11月3–4日成讨论版；独立6–10人时/专业20–40人时及等待另计，见[排期004](tonglun_reference_remaining_work_20261102_004.md)。
+- 新增生成/OCR收费调用0；未改原PDF、原录库、学生库或其他书库，未部署/提交/推送。[入口整理前历史](tonglun_reference_state_history_20261102_001.md)保留当时表述；整体专业审核与独立评价仍未完成。
+- [最新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_160101.json)固定6608文件，[封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_041.json)；采样2026-11-03T08:00:52.624Z为5小时16.0%、周67.0%，不是财务余额。新增收费OCR/生成0，未改学生库/其他书库/PDF，未部署、提交、推送。整体审核及独立评分继续待办。
 <!-- tonglun-current-end -->
 
 ## 以下为历史批次原记录（保留当时表述）
@@ -780,3 +804,240 @@
 
 - 2026-10-27 10:21接续：[本批说明](tonglun_reference_checkpoint_validation_20261027.md)。当前89建议、227研究快照及论文方法底稿接续；两个书库顶部入口纠正陈旧当前值、历史保留。保存两个人工夹具本地示例及入口JSON原文。此前51级封存1681指纹、113MD/2316链接通过，新外层另实跑。 当前补证139条、89处建议编辑、60待证、72局部核实（重叠）；原139待核/127隔离、默认175不变。
 - [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_102131.json)固定1530文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_029.json)；额度采样2026-10-27T02:21:30.426Z，5小时96.0%、周41.0%，不是财务余额。
+
+- 2026-10-27 11:37接续：[本批说明](tonglun_reference_current92_20261027.md)。新增плюхать词形、варианты术语一致性推断及列宾原作был引文；当前92建议82提案57待证。旧89处ID/来源范围/责任保持，原139待核及227冻结快照不变。 当前补证139条、92处建议编辑、57待证、72局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_113701.json)固定1592文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_030.json)；额度采样2026-10-27T03:37:00.344Z，5小时73.0%、周11.0%，不是财务余额。
+
+- 2026-10-27 11:43接续：[本批说明](tonglun_reference_228_progress_20261027.md)。词组概念2405码位4页完整纯文本复读，新228保留旧227、62编辑；冻结扩容检索旧150 top1退步97→96，Q077/Q078降位、新题第2，未按结果改题调参。论文新7版本8组表另存，候选92/原139待核不变。 当前补证139条、92处建议编辑、57待证、72局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_114338.json)固定1624文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_031.json)；额度采样2026-10-27T03:43:36.858Z，5小时85.0%、周13.0%，不是财务余额。
+
+- 2026-10-27 11:46接续：[本批说明](tonglun_reference_checkpoint92_20261027.md)。当前92建议及228快照接续核验；事后拆解3题两版本的6命中表/30分数/44词项贡献，Q077仅识别词组及同分排序机制，未调参改题。此前54级封存1802指纹、123MD/2388链接通过，新增外层另实跑。 当前补证139条、92处建议编辑、57待证、72局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_114629.json)固定1645文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_032.json)；额度采样2026-10-27T03:46:28.808Z，5小时90.0%、周14.0%，不是财务余额。
+
+- 2026-10-27 11:49接续：[本批说明](tonglun_reference_synonym_followup_20261027.md)。同义词单元5756码位6页完整纯文本及边界复读，新增原139项之外бегемонт→бегемот观察1条，原印/词典旁证另存；未并入当前92建议，未扩入228、未建229，不以原清单覆盖冒称全书无新疑点。 当前补证139条、92处建议编辑、57待证、72局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_114928.json)固定1659文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_033.json)；额度采样2026-10-27T03:49:27.337Z，5小时97.0%、周15.0%，不是财务余额。
+
+- 2026-10-27 17:40接续：[本批说明](tonglun_reference_229_progress_20261027.md)。更正补充001即原006重复身份：唯一139/92不增计，临时补充包只作撤回历史。229保留旧228、原006/007两建议及5756码位6页整节；冻结检索top1 96→95，Q029 1→2，新题1，未调参。 当前补证139条、92处建议编辑、57待证、72局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_174013.json)固定1714文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_034.json)；额度采样2026-10-27T09:40:11.410Z，5小时10.0%、周17.0%，不是财务余额。
+
+- 2026-10-27 17:59接续：[本批说明](tonglun_reference_current93_20261027.md)。зимник人物义正面词典支持保留；052新署名Вайнери→Вайнеры使当前93建议，非重复006加数。очень довольно延续保留，原作邀茶问句语境警示另列，中译不改。当前83提案55待证1保留、73局部重叠；229及实验CSV冻结不动。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_175955.json)固定1780文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_035.json)；额度采样2026-10-27T09:59:52.224Z，5小时34.0%、周21.0%，不是财务余额。
+
+- 2026-10-27 18:13接续：[本批说明](tonglun_reference_traceable229_local_20261027.md)。229离线证据包来源229/派生64/跨页424/13负向通过，700封存命中表重放、已知60规则题保持漏6误2；10移目录CLI无网络DB。另16手写主张夹具逐字16通过但参考只4窄支持，显式原转录声明4拒绝，32空槽；非模型输出或独立语义准确率。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_181335.json)固定1840文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_036.json)；额度采样2026-10-27T10:13:32.332Z，5小时56.0%、周24.0%，不是财务余额。
+
+- 2026-10-27 18:42接续：[本批说明](tonglun_reference_230_progress_20261027.md)。新增070三页2033码位纯文本阅读，6规范化单元7488码位/110教学组；230保留旧229，无新编辑。冻结top3 121→120、Q111 3→4，新题1；核明旧150全部原ready，新10另列。第二版方法底稿汇总；复数二格表获体系旁证但不猜两-ей位置，仍待核。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_184220.json)固定1904文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_037.json)；额度采样2026-10-27T10:42:16.558Z，5小时89.0%、周30.0%，不是财务余额。
+
+- 2026-10-27 18:47接续：[本批说明](tonglun_reference_checkpoint230_20261027.md)。最终接续固定候选93/230快照/229运行包的版本区别，229 ZIP9成员逐字节验证；当前方法底稿002、分母核查及两类空评阅不混数。此前60级封存2088指纹、151MD/2485链接通过，新外层另核。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261027_184758.json)固定1925文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_038.json)；额度采样2026-10-27T10:47:55.333Z，5小时95.0%、周31.0%，不是财务余额。
+
+- 2026-10-28 10:20接续：[本批说明](tonglun_reference_232_progress_20261028.md)。新增071/072整单元纯文本复读及目标/错误/词偶角色，231/232分别冻结评价，旧150排序均未变；候选93不改。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_102019.json)固定1994文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_039.json)；额度采样2026-10-28T02:20:14.446Z，5小时27.0%、周36.0%，不是财务余额。
+
+- 2026-10-28 10:31接续：[本批说明](tonglun_reference_233_diagnostic_20261028.md)。073新增纯文本研究层并保留иᵉ/ыᵉ局部不一致；233两旧题退步保留，词项碰撞与意图诊断另列，不改算法。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_103148.json)固定2032文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_040.json)；额度采样2026-10-28T02:31:47.862Z，5小时42.0%、周38.0%，不是财务余额。
+
+- 2026-10-28 10:42接续：[本批说明](tonglun_reference_support_distribution_20261028.md)。同16主张夹具去参考标签、不同顺序的本地分发包及空表统计，32槽为替代不新增样本；未外发、未填写、未实际盲评。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_104220.json)固定2057文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_041.json)；额度采样2026-10-28T02:42:19.736Z，5小时52.0%、周40.0%，不是财务余额。
+
+- 2026-10-28 10:56接续：[本批说明](tonglun_reference_235_progress_20261028.md)。新增075/076完整纯文本研究层，235旧150排序相对233不再变化；论文底稿003及14版本22组表汇总当前范围，保留233退步和意图诊断。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_105649.json)固定2127文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_042.json)；额度采样2026-10-28T02:56:48.517Z，5小时67.0%、周42.0%，不是财务余额。
+
+- 2026-10-28 15:44接续：[本批说明](tonglun_reference_traceable235_local_20261028.md)。235离线运行包/ZIP完成：724既有命中表、440跨页、12移目录CLI重放；旧规则压力仍漏6误2，错误端推荐反例仍可过逐字校验，论文底稿004补真实边界。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_154437.json)固定2172文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_043.json)；额度采样2026-10-28T07:44:30.604Z，5小时1.0%、周0.0%，不是财务余额。
+
+- 2026-10-28 16:11接续：[本批说明](tonglun_reference_238_progress_20261028.md)。236—238构词三整单元新增5950码位，无编辑；14规范化阅读、17版本/28组论文表通过，旧150排序无新增变化，235离线工具范围另列。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_161149.json)固定2265文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_044.json)；额度采样2026-10-28T08:11:47.147Z，5小时31.0%、周5.0%，不是财务余额。
+
+- 2026-10-28 16:33接续：[本批说明](tonglun_reference_243_progress_20261028.md)。243研究快照与离线包：19规范化阅读/22版本38组，756命中表、462跨页、16移目录CLI通过；Q148退步及IDF机制诊断写入底稿005，不当独立准确率。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_163319.json)固定2440文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_045.json)；额度采样2026-10-28T08:33:16.973Z，5小时56.0%、周9.0%，不是财务余额。
+
+- 2026-10-28 17:07接续：[本批说明](tonglun_reference_thesis_preparation_20261028_006.md)。251研究与离线包完成：27阅读/30版本54组，788既有命中表、481跨页、19移目录CLI通过；Q139/Q124退步及31开发题真实名次写入006，独立语义评价仍0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_170758.json)固定2681文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_046.json)；额度采样2026-10-28T09:07:55.417Z，5小时92.0%、周14.0%，不是财务余额。
+
+- 2026-10-28 17:13接续：[本批说明](tonglun_reference_thesis_preparation_20261028_006.md)。本窗口近额度上限交接：251主交付保持；递归指纹通过。新增全27汇总/32上下文诊断未通过，其断言兼容性缺口单列，未计通过。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_171333.json)固定2691文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_047.json)；额度采样2026-10-28T09:13:28.131Z，5小时100.0%、周16.0%，不是财务余额。
+
+- 2026-10-28 21:36接续：[本批说明](tonglun_reference_thesis_preparation_20261028_007.md)。27来源校验002及32上下文包/8预算边界包通过；combined取3只有6/8目标进入提示，取5为7/8。失败001保留，未改变默认或声称独立语义准确率。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_213633.json)固定2758文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_048.json)；额度采样2026-10-28T13:36:26.427Z，5小时10.0%、周17.0%，不是财务余额。
+
+- 2026-10-28 22:02接续：[本批说明](tonglun_reference_thesis_preparation_20261028_008.md)。254快照/30阅读/论文表006新增三节12691码位零编辑；Q111跌出top5、最新下042开发题combined未入top5均保留。已验离线包仍251，非全书批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_220227.json)固定2866文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_049.json)；额度采样2026-10-28T14:02:24.178Z，5小时32.0%、周21.0%，不是财务余额。
+
+- 2026-10-28 22:08接续：[本批说明](tonglun_reference_thesis_preparation_20261028_009.md)。254离线包与ZIP、494跨页/64派生拒绝/800命中表/24移目录CLI通过。已知语义缺口及漏6误2保持，非独立效果或全书批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_220835.json)固定2904文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_050.json)；额度采样2026-10-28T14:08:32.804Z，5小时43.0%、周23.0%，不是财务余额。
+
+- 2026-10-28 22:28接续：[本批说明](tonglun_reference_thesis_preparation_20261028_010.md)。257研究及离线包、33完整阅读、67派生拒绝/499跨页/812命中表/27移目录CLI通过。三处既有编辑分别重放，最新开发题未入top5保留；非全书批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_222850.json)固定3034文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_051.json)；额度采样2026-10-28T14:28:45.334Z，5小时66.0%、周26.0%，不是财务余额。
+
+- 2026-10-28 23:00接续：[本批说明](tonglun_reference_thesis_preparation_20261028_011.md)。260研究及运行、36完整阅读、三幅曲线绑定、68派生拒绝/503跨页/824命中表/30移目录CLI与36已见题packet通过。原库应用0，非独立语义效果或全书批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_230059.json)固定3207文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_052.json)；额度采样2026-10-28T15:00:56.435Z，5小时97.0%、周31.0%，不是财务余额。
+
+- 2026-10-28 23:03接续：[本批说明](tonglun_reference_thesis_preparation_20261028_011.md)。260阶段收尾指纹/链接通过，未新增正文、实验或批准；全书与独立评阅继续待办。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261028_230333.json)固定3217文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261026_053.json)；额度采样2026-10-28T15:03:29.096Z，5小时99.0%、周31.0%，不是财务余额。
+
+- 2026-10-29 12:42接续：[本批说明](tonglun_reference_thesis_preparation_20261029_001.md)。263研究及运行、39完整阅读/4367新增码位零编辑、共享开发题052退步与上064新题失败如实保留。68派生拒绝/507跨页/836命中表/33移目录CLI通过，非整体批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_124244.json)固定3345文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_001.json)；额度采样2026-10-29T04:42:44.868Z，5小时29.0%、周36.0%，不是财务余额。
+
+- 2026-10-29 13:04接续：[本批说明](tonglun_reference_thesis_preparation_20261029_002.md)。266快照及运行/42阅读、509跨页/848命中表/36移目录CLI通过。052共享题跌出top5保留；主语缺损未补字，原hold保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_130427.json)固定3470文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_002.json)；额度采样2026-10-29T05:04:25.673Z，5小时57.0%、周40.0%，不是财务余额。
+
+- 2026-10-29 13:23接续：[本批说明](tonglun_reference_thesis_preparation_20261029_003.md)。269快照/45阅读、516跨页/860命中表/39移目录CLI及36已见题packet通过；ИК-4/5未进top5及三项共享退步保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_132330.json)固定3645文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_003.json)；额度采样2026-10-29T05:23:27.778Z，5小时93.0%、周46.0%，不是财务余额。
+
+- 2026-10-29 13:26接续：[本批说明](tonglun_reference_thesis_preparation_20261029_004.md)。269已见9题尾部18次重放；ИК-4/5第6/7、063第8、064第15/16。单词项同分竞争及预算排除0已分列，默认未改。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_132606.json)固定3660文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_004.json)；额度采样2026-10-29T05:26:03.009Z，5小时95.0%、周46.0%，不是财务余额。
+
+- 2026-10-29 13:28接续：[本批说明](tonglun_reference_thesis_preparation_20261029_005.md)。三后续来源4915码位/52段逐段绑定并初读；未完成视觉核验/完整阅读、不新增研究成员，269/45保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_132814.json)固定3677文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_005.json)；额度采样2026-10-29T05:28:11.917Z，5小时97.0%、周47.0%，不是财务余额。
+
+- 2026-10-29 19:09接续：[本批说明](tonglun_reference_thesis_preparation_20261029_006.md)。272/48阅读、523跨页/872命中表/42移目录CLI通过；ИК-6/7失败及056退步保留，历史801误字段追加更正为实测730。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_190907.json)固定3809文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_006.json)；额度采样2026-10-29T11:09:05.513Z，5小时20.0%、周50.0%，不是财务余额。
+
+- 2026-10-29 19:24接续：[本批说明](tonglun_reference_thesis_preparation_20261029_007.md)。275/51阅读、540跨页/884命中表/46移目录CLI通过；3旧编辑重放，词汇学记法另建002；同词串两个位置来源不同。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_192410.json)固定3987文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_007.json)；额度采样2026-10-29T11:24:03.026Z，5小时49.0%、周55.0%，不是财务余额。
+
+- 2026-10-29 19:37接续：[本批说明](tonglun_reference_thesis_preparation_20261029_008.md)。278/54阅读、549跨页/896命中表/49移目录CLI通过；六共享路径10节点10边、简单8/缩略8/混合9分层。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_193757.json)固定4122文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_008.json)；额度采样2026-10-29T11:37:53.753Z，5小时76.0%、周59.0%，不是财务余额。
+
+- 2026-10-29 19:48接续：[本批说明](tonglun_reference_thesis_preparation_20261029_009.md)。281/57阅读、554跨页/908命中表/52移目录CLI通过；下册表36格、接续5例、双向6组分层，旧待核保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_194840.json)固定4251文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_009.json)；额度采样2026-10-29T11:48:35.936Z，5小时96.0%、周62.0%，不是财务余额。
+
+- 2026-10-29 19:49接续：[本批说明](tonglun_reference_thesis_preparation_20261029_010.md)。281收尾：36已见9题上下文包、22完整排序及Q054固定问题2→6→2→2→6敏感性存证；辅音3节仅来源交接，不增完成量。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261029_194915.json)固定4328文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261029_010.json)；额度采样2026-10-29T11:49:01.004Z，5小时97.0%、周62.0%，不是财务余额。
+
+- 2026-10-30 09:59接续：[本批说明](tonglun_reference_thesis_preparation_20261030_001.md)。284研究/60完整阅读；辅音三节2873码位零编辑，四组合920命中表、558跨页及55移目录CLI通过，分类开发题未入top5如实保留。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261030_095947.json)固定4455文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261030_001.json)；额度采样2026-10-30T01:59:45.096Z，5小时20.0%、周66.0%，不是财务余额。
+
+- 2026-10-30 15:25接续：[本批说明](tonglun_reference_thesis_preparation_20261030_002.md)。287研究/63完整阅读，4406原码位/29组，旧重音1处重放；932命中表/564跨页/58移目录CLI通过，新两题未入top5保留。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261030_152544.json)固定4598文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261030_002.json)；额度采样2026-10-30T07:25:41.825Z，5小时5.0%、周79.0%，不是财务余额。
+
+- 2026-11-01 12:21接续：[本批说明](tonglun_reference_thesis_preparation_20261030_003.md)。290研究/66完整阅读；7193原码位50组，跨表环境编号与合并空白保留，944命中表/572跨页/61CLI通过。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_122151.json)固定4769文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261030_003.json)；额度采样2026-11-01T04:21:41.283Z，5小时1.0%、周0.0%，不是财务余额。
+
+- 2026-11-01 12:35接续：[本批说明](tonglun_reference_thesis_preparation_20261101_001.md)。293研究/69完整阅读，本批10914原码位/61组；来源、检索、跨页及离线运行通过，原隔离保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_123516.json)固定4911文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_001.json)；额度采样2026-11-01T04:34:22.681Z，5小时26.0%、周4.0%，不是财务余额。
+
+- 2026-11-01 12:45接续：[本批说明](tonglun_reference_thesis_preparation_20261101_002.md)。296研究/72完整阅读，本批7568原码位/52组；来源、检索、跨页及离线运行通过，原隔离保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_124509.json)固定5053文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_002.json)；额度采样2026-11-01T04:45:07.403Z，5小时42.0%、周6.0%，不是财务余额。
+
+- 2026-11-01 12:55接续：[本批说明](tonglun_reference_thesis_preparation_20261101_003.md)。299研究/75完整阅读，本批18474原码位/69组；来源、检索、跨页及离线运行通过，原隔离保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_125520.json)固定5244文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_003.json)；额度采样2026-11-01T04:55:17.949Z，5小时64.0%、周10.0%，不是财务余额。
+
+- 2026-11-01 13:02接续：[本批说明](tonglun_reference_thesis_preparation_20261101_004.md)。302研究/78完整阅读，本批24843原码位/61组；来源、检索、跨页及离线运行通过，原隔离保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_130233.json)固定5418文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_004.json)；额度采样2026-11-01T05:02:27.802Z，5小时76.0%、周12.0%，不是财务余额。
+
+- 2026-11-01 13:13接续：[本批说明](tonglun_reference_research_entry_20261101.md)。全302研究版与中文方法结果初稿、失败诊断、书目执笔旁表交接；工程范围完成，139内容问题和独立评阅保留。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_131304.json)固定5539文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_005.json)；额度采样2026-11-01T05:12:55.024Z，5小时86.0%、周13.0%，不是财务余额。
+
+- 2026-11-01 13:19接续：[本批说明](tonglun_reference_reproducible302_study_20261101.md)。当前四范围1500次词面检索在项目外目录完整重现；复现ZIP与作者2–4小时后续计划交接，独立评阅仍0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_131929.json)固定5570文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_006.json)；额度采样2026-11-01T05:19:25.447Z，5小时96.0%、周15.0%，不是财务余额。
+
+- 2026-11-01 18:29接续：[本批说明](tonglun_reference_research_entry_20261101_002.md)。字符回退开发对照与20题风险检查、17目标文本初读和既有语法疑点补证已交接；候选不推广默认，原139保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_182943.json)固定5644文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_007.json)；额度采样2026-11-01T10:29:36.751Z，5小时34.0%、周21.0%，不是财务余额。
+
+- 2026-11-01 18:45接续：[本批说明](tonglun_reference_fidelity_pilot_materials_20261101.md)。通论10题两臂20份生成前输入与共享教材参考池、离线材料包002及执行边界测试就绪；真实生成0，等待新的有限调用授权。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_184556.json)固定5767文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_008.json)；额度采样2026-11-01T10:45:50.031Z，5小时55.0%、周24.0%，不是财务余额。
+
+- 2026-11-01 18:58接续：[本批说明](tonglun_reference_research_entry_20261101_003.md)。787术语源行与302正文四层字面关联及离线研究包002通过；旧矩阵全重放，既有待核和默认范围不改，生成授权仍待回复。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_185850.json)固定5806文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_009.json)；额度采样2026-11-01T10:58:43.071Z，5小时73.0%、周27.0%，不是财务余额。
+
+- 2026-11-01 19:09接续：[本批说明](tonglun_reference_research_entry_20261101_004.md)。实际调用前固定双臂评分口径，15项执行/审计夹具验收通过；真实请求0且未定义比例保持为空，新增剩余工时条件表。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_190927.json)固定5824文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_010.json)；额度采样2026-11-01T11:09:22.584Z，5小时87.0%、周29.0%，不是财务余额。
+
+- 2026-11-01 19:11接续：[本批说明](tonglun_reference_fidelity_probe_limits_20261101.md)。生成前复核30探针上下文并记录10题覆盖边界；不把局部覆盖等同完整答案，不改冻结请求，真实生成仍0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_191122.json)固定5837文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_011.json)；额度采样2026-11-01T11:11:16.317Z，5小时90.0%、周30.0%，不是财务余额。
+
+- 2026-11-01 19:15接续：[本批说明](tonglun_reference_research_entry_20261101_005.md)。生成前修正审计器额外上限，v2共19项夹具通过；导师讨论提纲与条件工时已备，真实生成0、原139待核与独立0保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_191529.json)固定5854文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_012.json)；额度采样2026-11-01T11:15:25.720Z，5小时93.0%、周30.0%，不是财务余额。
+
+- 2026-11-01 19:17接续：[本批说明](tonglun_reference_fidelity_scoring_correction_20261101.md)。修正审计器连通实际冻结来源，30合成锚点×4臂/来源声明共120检查通过；仅接线夹具非模型回答。年代原作获取失败留痕，原待核不解除。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_191728.json)固定5866文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_013.json)；额度采样2026-11-01T11:17:24.837Z，5小时96.0%、周31.0%，不是财务余额。
+
+- 2026-11-01 23:17接续：[本批说明](tonglun_reference_fallback_failure_analysis_20261101.md)。20压力题原命中精确重放，分解标题字串分数并证明N01/N10不同书外需求的命中列表同分；事后诊断，未修改算法或新增生成。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_231709.json)固定5882文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_014.json)；额度采样2026-11-01T15:17:08.267Z，5小时3.0%、周32.0%，不是财务余额。
+
+- 2026-11-01 23:27接续：[本批说明](tonglun_reference_research_entry_20261101_006.md)。新增否定措辞开发对照与固定来源复核，384检索非384独立题；两历史疑点补证但不唯一修书，真实生成与独立评分0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_232732.json)固定5913文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_015.json)；额度采样2026-11-01T15:27:24.906Z，5小时16.0%、周34.0%，不是财务余额。
+
+- 2026-11-01 23:32接续：[本批说明](tonglun_reference_professional_review_navigation_20261101_002.md)。139问题按127单元编专业导航002，93编辑与218原页图/242文件引用绑定；补统计边界流程图。仅导航、无新评分或批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_233207.json)固定5933文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_016.json)；额度采样2026-11-01T15:32:02.902Z，5小时24.0%、周35.0%，不是财务余额。
+
+- 2026-11-01 23:37接续：[本批说明](tonglun_reference_negative_request_candidate_20261101.md)。范围禁止语候选在48已见题消除24误拦，但20追加反例新增A16漏拦；17/20净改善不掩盖风险，保持默认和冻结生成输入。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261101_233744.json)固定5950文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261101_017.json)；额度采样2026-11-01T15:37:36.145Z，5小时31.0%、周36.0%，不是财务余额。
+
+- 2026-11-02 00:10接续：[本批说明](tonglun_reference_research_entry_20261102.md)。11月2日简明入口汇总材料情境、473/465复用台账、8项原论文方法依据与18文件离线规则包；384检索/424范围判定在项目外重放，原待核和真实生成0保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_001027.json)固定6010文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_018.json)；额度采样2026-11-01T16:10:22.425Z，5小时60.0%、周41.0%，不是财务余额。
+
+- 2026-11-02 00:21接续：[本批说明](tonglun_reference_relational302_20261102.md)。新增同快照只读关系表003与5文件ZIP，302文本/730页/933关联/487来源段/139问题/93编辑逐条重放，3后续补证另列；13项目外CLI和一致性备份/只读拒绝通过，无原库更新。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_002110.json)固定6040文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_019.json)；额度采样2026-11-01T16:21:03.236Z，5小时75.0%、周43.0%，不是财务余额。
+
+- 2026-11-02 12:23接续：[本批说明](tonglun_reference_research_entry_20261102_002.md)。补读默认未目标化25单元33651码位，冻结25开发问题后200检索；默认目标覆盖175非准确率。概述语境72检索另列；复用台账11组507/496，RG11两页仅确认原字样，新编辑/独立评分/模型回答0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_122306.json)固定6077文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_020.json)；额度采样2026-11-02T04:23:03.621Z，5小时23.0%、周48.0%，不是财务余额。
+
+- 2026-11-02 12:41接续：[本批说明](tonglun_reference_research_entry_20261102_003.md)。45编校目标单元125687码位全文复读，45题先冻结后360检索；前5原35/45、候选36/45，302开发目标集合覆盖非准确率。台账12组552/541，专家/生成/放行0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_124154.json)固定6132文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_021.json)；额度采样2026-11-02T04:41:47.478Z，5小时48.0%、周52.0%，不是财务余额。
+
+- 2026-11-02 12:44接续：[本批说明](tonglun_reference_thesis_discussion_entry_20261102.md)。新增连贯论文讨论稿与条件排期003，四批结果不混算，明确302目标覆盖不等于正确率；12项数字/案例核对通过，原139及专家0/生成0保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_124454.json)固定6146文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_022.json)；额度采样2026-11-02T04:44:48.065Z，5小时50.0%、周52.0%，不是财务余额。
+
+- 2026-11-02 12:47接续：[本批说明](tonglun_reference_thesis_discussion_entry_20261102.md)。附录TLA-BIB-002补INION机构2005索引线索，直开429，无原版页/权威卡，不统一年份；错误作者检索已排除，新增编辑/解除0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_124721.json)固定6157文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_023.json)；额度采样2026-11-02T04:47:13.357Z，5小时52.0%、周52.0%，不是财务余额。
+
+- 2026-11-02 12:49接续：[本批说明](tonglun_reference_thesis_discussion_entry_20261102.md)。完整复现45题实际上下文缺口的21入口观察；原11为2无词/7低分/1同分/1排4，候选10保留EG35仅共享联系未达阈值。事后全排序不覆盖原null，参数/题目不改。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_124943.json)固定6169文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_024.json)；额度采样2026-11-02T04:49:35.348Z，5小时56.0%、周53.0%，不是财务余额。
+
+- 2026-11-02 12:53接续：[本批说明](tonglun_reference_thesis_discussion_entry_20261102.md)。新增评阅操作说明，复读9探针引用的8段1805码位；条件继承、一般不等绝对及缺漏/冲突分开。原42输入文件+清单共43保持，原30探针/分母不增，真实回答/评分0。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_125350.json)固定6183文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_025.json)；额度采样2026-11-02T04:53:45.092Z，5小时62.0%、周54.0%，不是财务余额。
+
+- 2026-11-02 13:00接续：[本批说明](tonglun_reference_research_entry_20261102_004.md)。按原45锚点全量核图，45短片段对应47图/EG09与EG20跨页；只核所选字串，不认证整页/整节或改变original_print程序拒绝。原139/默认175/专家0保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_130028.json)固定6217文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_026.json)；额度采样2026-11-02T05:00:27.858Z，5小时72.0%、周55.0%，不是财务余额。
+
+- 2026-11-02 13:02接续：[本批说明](tonglun_reference_research_entry_20261102_004.md)。事后重构新增70题联合范围140上下文：原123/候选126不同来源，67同列表/3变；整节预算省略3题但目标前三被丢0。分组文字量与302行含零出现来源表齐备，非模型利用/自然频率/新检索实验。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_130232.json)固定6232文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_027.json)；额度采样2026-11-02T05:02:25.066Z，5小时75.0%、周56.0%，不是财务余额。
+
+- 2026-11-02 13:10接续：[本批说明](tonglun_reference_research_entry_20261102_005.md)。默认25短锚点核图完成，合并编校45共70锚点/两选择内70不同图、3跨页；非70整节审定或历史新增70页。论文补段002已写好，包含140旧上下文分布与分母边界。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_131012.json)固定6261文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_028.json)；额度采样2026-11-02T05:10:06.989Z，5小时84.0%、周57.0%，不是财务余额。
+
+- 2026-11-02 13:12接续：[本批说明](tonglun_reference_research_entry_20261102_005.md)。重构默认25题在175/302范围的全部22上下文缺口观察，前五及分数一致；RG02失焦非空词、RG16跨词界、RG04前五不入前三、RG21扩容第2到第6分开。事后诊断不补规则或改旧null。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_131202.json)固定6275文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_029.json)；额度采样2026-11-02T05:11:59.068Z，5小时86.0%、周58.0%，不是财务余额。
+
+- 2026-11-02 13:14接续：[本批说明](tonglun_reference_research_entry_20261102_006.md)。完整讨论稿002合并70锚点核图、140上下文分布与默认25诊断，20项数字/案例核对通过；入口006集中当前材料。作者选择主分析与核对仍预算2–4小时，原139待核/真实生成/独立评价状态不变。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_131406.json)固定6290文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_030.json)；额度采样2026-11-02T05:14:01.102Z，5小时87.0%、周58.0%，不是财务余额。
+
+- 2026-11-02 13:15接续：[本批说明](tonglun_reference_research_entry_20261102_006.md)。附录版次有限补查：大学馆目录索引2004/168与国家馆参考列表索引2004/169分存，出版社后出2021/170不能倒推旧版；仍无2005完整权威卡或版权页，TLA-BIB-002不解除。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_131546.json)固定6302文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_031.json)；额度采样2026-11-02T05:15:42.673Z，5小时88.0%、周58.0%，不是财务余额。
+
+- 2026-11-02 13:17接续：[本批说明](tonglun_reference_research_entry_20261102_006.md)。导师讨论轻量ZIP6文件13143字节，文章链接改16证据编号、无教材全文/问答/学生数据/密钥。独立目录解压字节/CRC与Python-I检查通过，改副本拒绝；仅本地生成，非语义评阅或已发送。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_131725.json)固定6322文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_032.json)；额度采样2026-11-02T05:17:21.993Z，5小时89.0%、周58.0%，不是财务余额。
+
+- 2026-11-02 23:35接续：[本批说明](tonglun_reference_research_entry_20261102_006.md)。页级窗口上下文候选70开发比较：单元排名不变，原省略3→0、篇幅约少37.56%，默认短锚点18→16/编校34→26，10丢失保留，不建议默认替换。933投影/93编辑与7+3边界检查通过；19文件ZIP项目外重放70包及5CLI正反通过。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_233500.json)固定6373文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_033.json)；额度采样2026-11-02T15:34:52.156Z，5小时7.0%、周59.0%，不是财务余额。
+
+- 2026-11-02 23:45接续：[本批说明](tonglun_reference_research_entry_20261102_007.md)。论文讨论稿003整合窗口负面结果，29项数字/案例核对通过；两篇ACL原件实际读26选定文本页/6其中图表页，非45页全读。复用004为13组622成员/541不同字符串，新增窗口70全复用。导师包002与深夜排期004更新，作者2–4小时，专业20–40人时另计。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_234519.json)固定6421文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_034.json)；额度采样2026-11-02T15:45:12.527Z，5小时19.0%、周61.0%，不是财务余额。
+
+- 2026-11-02 23:50接续：[本批说明](tonglun_reference_research_entry_20261102_007.md)。实际使用指南通过9次本地CLI：默认/规范化研究查询、不可测量需求阻止、附录显式研究门禁与原印声明拒绝。首001附录Windows输出解码失败留存，002加-X utf8通过；不是新独立实验/生成或附录正式导入。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_235038.json)固定6460文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_035.json)；额度采样2026-11-02T15:50:31.502Z，5小时24.0%、周62.0%，不是财务余额。
+
+- 2026-11-02 23:57接续：[本批说明](tonglun_reference_research_entry_20261102_008.md)。年代疑点1956原始论文43–67全文25页目视阅读，23新范围/2复读；68仅确认新篇边界，非167页全刊已读。时长/史前时点及不同事件年代分开，仍无唯一修字，TL-V1-017不解除。入口008加入实际使用指南与此补读。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261102_235728.json)固定6514文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261102_036.json)；额度采样2026-11-02T15:57:21.342Z，5小时33.0%、周63.0%，不是财务余额。
+
+- 2026-11-03 15:30接续：[本批说明](tonglun_reference_research_entry_20261102_008.md)。补плывун中文专业术语旁证：政府GEO148四选定页核读及教材380复看，quicksand—流砂/教育辞书流沙分计，未建立唯一俄汉对应，TL-V1-084不解除。军衔另得1720官方馆藏入口但TLS失败，正文阅读0，TL-V1-018保持。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_153016.json)固定6536文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_037.json)；额度采样2026-11-03T07:30:15.024Z，5小时3.0%、周65.0%，不是财务余额。
+
+- 2026-11-03 15:32接续：[本批说明](tonglun_reference_research_entry_20261103_009.md)。研究入口009集中使用指南、讨论稿003和11月3日术语/馆藏补证；按当前下午时点保留作者2–4小时条件排期。旁证不改原139待核/默认175或旧快照，原生成输入不变。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_153252.json)固定6547文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_038.json)；额度采样2026-11-03T07:32:44.854Z，5小时5.0%、周65.0%，不是财务余额。
+
+- 2026-11-03 15:39接续：[本批说明](tonglun_reference_research_entry_20261103_010.md)。讨论稿004澄清拟输入未发送及EG26非因果观察；实验正文数字不变，保留旧稿与导师包002。入口010区分当前修订和历史包。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_153904.json)固定6560文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_039.json)；额度采样2026-11-03T07:38:56.284Z，5小时10.0%、周66.0%，不是财务余额。
+
+- 2026-11-03 15:58接续：[本批说明](tonglun_reference_research_entry_20261103_011.md)。导师包003同步讨论稿004并验证链接转换可逆；原转录/研究快照编码差额逐编辑重放，三份官方馆藏版本分开记录。无新生成、原页或专业批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_155808.json)固定6593文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_040.json)；额度采样2026-11-03T07:57:58.632Z，5小时15.0%、周67.0%，不是财务余额。
+
+- 2026-11-03 16:01接续：[本批说明](tonglun_reference_research_entry_20261103_012.md)。词干增音完整833码位对照两页中的本节区段并放大原行；原印流动与лям-а确认对应，不猜改、未作词义批准或解除原待核。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_160101.json)固定6608文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_041.json)；额度采样2026-11-03T08:00:52.624Z，5小时16.0%、周67.0%，不是财务余额。
+
+- 2026-11-03 16:43接续：[本批说明](tonglun_reference_research_entry_20261103_012.md)。按用户要求导出人工审核清单：正文139项、附录术语3组及书目2组，共144组记录；不是144错误。保留93正文/5附录字段提案和近期补证；编号、427本地链接及242证据指纹通过，人工结论未填，不应用或批准。 当前补证139条、93处建议编辑、55待证、73局部核实（重叠）；原139待核/127隔离、默认175不变。
+- [新断点](../data/processed/tonglun_reference/evidence_checkpoint_20261103_164350.json)固定6627文件，[追加封存](../data/processed/tonglun_reference/reviews/delivery_addendum_20261103_042.json)；额度采样2026-11-03T08:43:50.543Z，5小时24.0%、周68.0%，不是财务余额。

@@ -346,6 +346,9 @@ function clearStudentState() {
   state.latestThreadId = null;
   $("#emptyState").classList.remove("hidden");
   $("#quizForm").classList.add("hidden");
+  $("#practicePage").classList.remove('is-practicing');
+  $("#practiceNavigator").classList.add('hidden');
+  $("#questionNav").replaceChildren();
   $("#quizMeta").textContent = "尚未生成练习";
   $("#quizProgressWrap").classList.add("hidden");
   $("#quizProgressBar").style.width = "0%";
@@ -1347,7 +1350,30 @@ function updateQuizProgress() {
   $("#quizProgressWrap").classList.remove("hidden");
   $("#quizProgressBar").style.width = `${percentage}%`;
   $("#quizProgressText").textContent = `${answered}/${questions.length} 已作答`;
+  for (const button of document.querySelectorAll('#questionNav button')) {
+    const selected = document.querySelector(`input[name="q${button.dataset.number}"]:checked`);
+    button.classList.toggle('answered', Boolean(selected));
+    button.setAttribute('aria-label', `第 ${button.dataset.number} 题，${selected ? '已作答' : '未作答'}`);
+  }
+  $("#nextUnansweredBtn").disabled = answered === questions.length;
 }
+
+function focusQuizQuestion(number) {
+  const question = document.querySelector(`.question[data-quiz-number="${number}"]`);
+  if (!question) return;
+  question.focus({preventScroll: true});
+  question.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+}
+
+$("#practiceSettingsBtn").addEventListener('click', () => {
+  const collapsed = $("#practicePage").classList.toggle('is-practicing');
+  $("#practiceSettingsBtn").setAttribute('aria-expanded', String(!collapsed));
+  $("#practiceSettingsBtn").textContent = collapsed ? '展开练习设置' : '收起设置，继续做题';
+});
+$("#nextUnansweredBtn").addEventListener('click', () => {
+  const next = state.quiz?.questions.find(q => !document.querySelector(`input[name="q${q.quiz_number}"]:checked`));
+  if (next) focusQuizQuestion(next.quiz_number);
+});
 
 async function generateQuiz(mode = "random", targetCode = "", dailyTaskId = 0) {
   if (!state.authenticated) {
@@ -1409,6 +1435,14 @@ async function generateQuiz(mode = "random", targetCode = "", dailyTaskId = 0) {
 function renderQuiz(quiz) {
   $("#emptyState").classList.add("hidden");
   $("#quizForm").classList.remove("hidden");
+  $("#practicePage").classList.add('is-practicing');
+  $("#practiceNavigator").classList.remove('hidden');
+  $("#practiceSettingsBtn").setAttribute('aria-expanded', 'false');
+  $("#practiceSettingsBtn").textContent = '展开练习设置';
+  $("#questionNav").innerHTML = quiz.questions.map(q => `<button type="button" data-number="${q.quiz_number}">${q.quiz_number}</button>`).join('');
+  for (const button of $("#questionNav").querySelectorAll('button')) {
+    button.addEventListener('click', () => focusQuizQuestion(button.dataset.number));
+  }
   const quizLabel = quiz.mode === "diagnostic"
     ? "入门诊断"
     : quiz.mode === "weakness_review"
@@ -1434,7 +1468,7 @@ function renderQuiz(quiz) {
         }
       }
       return `
-        <article class="question" data-question-id="${question.question_id}" data-quiz-number="${question.quiz_number}">
+        <article class="question" tabindex="-1" aria-label="第 ${question.quiz_number} 题" data-question-id="${question.question_id}" data-quiz-number="${question.quiz_number}">
           <div class="qhead">
             <span class="badge">${escapeHtml(question.quiz_number)}</span>
             <span class="badge">${escapeHtml(question.question_type_name)}</span>
@@ -1463,6 +1497,7 @@ function renderQuiz(quiz) {
     input.addEventListener("change", updateQuizProgress);
   }
   updateQuizProgress();
+  if (quiz.questions.length) focusQuizQuestion(quiz.questions[0].quiz_number);
 }
 
 async function submitQuiz(event) {
@@ -1477,6 +1512,13 @@ async function submitQuiz(event) {
       selected_answer: selected?.value || "",
     };
   });
+
+  const missing = answers.filter(answer => !answer.selected_answer);
+  if (missing.length) {
+    $("#answerHint").textContent = `还有 ${missing.length} 题未作答，已定位到第一道。`;
+    focusQuizQuestion(missing[0].quiz_number);
+    return;
+  }
 
   setSubmitLoading(true);
   applyQuestionExplanations([]);
